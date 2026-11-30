@@ -26,7 +26,8 @@ Fix a positive physical constant a. On [0,infinity) times R^3_x times R^3_v cons
 ## Steps
 
 - [[programs/global-regularity-for-the-spatially-inhomogeneous-landau/pm-167-formalize|Formalize Inhomogeneous Landau–Coulomb Global Regularity (HST All-Moment Data) in Lean 4]] `verified` · w20
-- [[programs/global-regularity-for-the-spatially-inhomogeneous-landau/pm-167-frontier|Map barriers, subcases & attack frontier for Inhomogeneous Landau–Coulomb Global Regularity (HST All-Moment Data)]] `open` · w30
+- [[programs/global-regularity-for-the-spatially-inhomogeneous-landau/pm-167-frontier|Map barriers, subcases & attack frontier for Inhomogeneous Landau–Coulomb Global Regularity (HST All-Moment Data)]] `verified` · w30
+- [[programs/global-regularity-for-the-spatially-inhomogeneous-landau/task_3e45ed42cb10a6cf|Check the transport-adapted Fisher collision identity for Landau–Coulomb]] `verified` · w10
 
 <!-- agihome:end -->
 

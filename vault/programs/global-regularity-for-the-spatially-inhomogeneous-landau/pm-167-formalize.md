@@ -6,7 +6,7 @@ title: "Formalize Inhomogeneous Landau–Coulomb Global Regularity (HST All-Mome
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/global-regularity-for-the-spatially-inhomogeneous-landau/#step-pm-167-formalize"
